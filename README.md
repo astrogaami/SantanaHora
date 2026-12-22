@@ -1,4 +1,4 @@
-# SantanaGati
+# Santanahora
 
 **A free, single-file tool that finds the strongest Lagna (rising sign) windows for a planned childbirth, using Vedic astrology (Jyotisha).**
 
@@ -39,7 +39,7 @@ It answers one question: **"Within the dates and times my doctor says are safe, 
 
 ## How to use it
 
-1. Download `SantanaGati.html` and open it in Chrome, Edge, Firefox or Safari.
+1. Download `SantanaHora.html` and open it in Chrome, Edge, Firefox or Safari.
 2. Enter the place and the date range your doctor has approved.
 3. Pick a strictness level (Moderate is a good start).
 4. Optionally add the family charts.
